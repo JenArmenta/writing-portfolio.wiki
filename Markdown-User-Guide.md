@@ -1,6 +1,7 @@
 
 ***
-# Markdown Syntax User Guide (This page was written in Markdown.)
+# Markdown Syntax User Guide 
+(This page was written in Markdown.)
 
 This guide provides an overview of Markdown syntax elements. Below are examples for creating the following in Markdown:
 - Headings

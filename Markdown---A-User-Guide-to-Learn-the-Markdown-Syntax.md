@@ -1,3 +1,5 @@
+
+***
 # Markdown Syntax User Guide
 
 This Markdown Guide provides an overview of Markdown syntax elements. Below there are examples for creating a Table of Contents, headings, tables, and how to upload images and files.
@@ -94,3 +96,5 @@ Just like a regular web link, but start with *mailto*:
          <img src="https://img.youtube.com/vi/HUBNt18RFbo/0.jpg" style="width:100%;">
       </a>
 </div>
+
+

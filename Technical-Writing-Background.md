@@ -1,4 +1,4 @@
-# Welcome to my technical writing portfolio!
+# Welcome!
 
 ## This page contains highlights from my career and was written using Markdown.
 

@@ -2,7 +2,7 @@
 ***
 # Markdown Syntax User Guide
 
-This Markdown Guide provides an overview of Markdown syntax elements. Below there are examples for creating a Table of Contents, headings, tables, and how to upload images and files.
+This Markdown Guide provides an overview of Markdown syntax elements. Below there are examples for creating a Table of Contents, headings, tables, and how to upload images and files. This page was written in Markdown.
 
 
 

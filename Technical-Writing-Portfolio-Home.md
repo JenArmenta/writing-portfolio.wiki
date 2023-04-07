@@ -6,7 +6,7 @@
 Highly skilled technical writer, proficient with delivering accurate, high-quality documentation. Proven ability for creating SOP’s, training manuals, reports, and software user guides. Expertise and natural talent for translating complex ideas and processes into simple, easy to digest terms. Recognized for outstanding interpersonal and communication skills with the ability to work effectively with cross functional teams, at all organizational levels.
 
 
-### AREAS OF EXPERTISE
+### EXPERIENCE HIGHLIGHTS
 - **TECHNICAL WRITING and EDITING**: Wrote software documentation user-guides and trained departmental employees on the new CRM, Odoo.
 - **HIGH QUALITY DOCUMENTATION**: Edited technical audit reports for industrial smelters applying to the RMI Conflict-free Sourcing Program.
 - **PROJECT MANAGEMENT**: Collaborated with SCB CEO and Workforce Development Manager in project strategy sessions to define company mission and scope, and workforce programs for the coming year. 

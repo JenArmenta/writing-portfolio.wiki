@@ -1,6 +1,6 @@
 # Career Transition – Helping Clients Survive the Neutral Zone
 
-_**As a former Career Coach, I wrote this article to help other professionals in my field when working with clients in career transition. This article was originally published in Career Convergence Magazine, February 2019. This version was created using Markdown.**_
+_**As a former Career Coach, I wrote this article for other professionals who were working with clients that were struggling with career transition. This article was originally published in Career Convergence Magazine, February 2019. This version was created using Markdown.**_
 
 <br>
 

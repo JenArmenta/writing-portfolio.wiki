@@ -1,94 +1,83 @@
 # La Fred Procedural Manual
 
 _**La Fred is a former client and pattern design firm. I was hired to write a procedural manual for her and her employees. This a part of the manual which consisted of over 25 pages. Her collection can be seen [here](Https://sewingpatterns.com/collections/la-fred). This version was created using Markdown.**_
-## Types of pattern orders
 
-### Individual orders: these are orders from individual customers. 
+## Types of Pattern Orders
 
-	Mail orders – customers can send in an order form or a letter requesting that a pattern be sent to them
-	Phone orders
-	Fax orders
-	Email orders
-	Website orders – these orders will get emailed to Fred’s account to let us know to fill it
-	In person orders – Fred can get orders at a conference, class or meeting which get filled when she returns from the trip.
+### Individual Orders
+These are orders from individual customers.
+* Mail orders – customers can send in an order form or a letter requesting that a pattern be sent to them.
+* Website orders – these orders will get emailed to Fred’s account to let us know to fill it.
+* In person orders – Fred can get orders at a conference, class or meeting which get filled when she returns from the trip.
 
-
-### Wholesale account orders: these are orders from Fred’s wholesale accounts. (I.e. Fabric stores and sewing supply stores) these orders are different because they will usually be from a store and they will be ordering more than most individual orders. Most wholesale accounts will not order less than 6 patterns.
-
-	Phone orders
-	Fax orders
-	Email orders
+### Wholesale Account Orders
+These are orders from Fred’s wholesale accounts. (I.e. Fabric stores and sewing supply stores) these orders are different because they will usually be from a store and they will be ordering more than most individual orders. Most wholesale accounts will not order less than 6 patterns.
+* Phone orders
+* Fax orders
+* Email orders
 
 
-Individual Orders
+## Individual Orders
 
-Processing a Credit Card
+### Processing a Credit Card
+1. Take all of the info that you just printed out: order detail and email.
+2. Press clear on the credit card machine.
+3. Then push “1.”
+4. It will ask for the customer’s account #, which is the 16 digit credit card number. Enter that number into the machine. Double check the number, then press “enter.”
+5. Then is asks for the expiration date of the card. Enter credit card exp date mmyy. Then press “enter.” 
+6. It then asks moto y/n. Press number 6 for no. Then press “enter.” 
+7. Then it will ask for the amount of the purchase. Type in the dollar amount and press “enter.”
+8. Machine will connect, process and print duplex receipt
+9. Take yellow copy and staple to customer’s invoice. (Which gets mailed to them.)
+10. Take top white copy and staple to order detail from website and email with 8 digits. Leave this next to the credit card machine for batching.
 
-* Processing customer credit card
-* Take all of the info that you just printed out: order detail and email.
-* Press clear on the credit card machine.
-* Then push “1.”
-* It will ask for the customer’s account #, which is the 16 digit credit card number. Enter that number into the machine. Double check the number, then press “enter.”
-* Then is asks for the expiration date of the card. Enter credit card exp date mmyy. Then press “enter.” 
-* It then asks moto y/n. Press number 6 for no. Then press “enter.” 
-* Then it will ask for the amount of the purchase. Type in the dollar amount and press “enter.”
-* Machine will connect, process and print duplex receipt
-* Take yellow copy and staple to customer’s invoice. (Which gets mailed to them.)
-* Take top white copy and staple to order detail from website and email with 8 digits. Leave this next to the credit card machine for batching.
-
-
-
-
-Preparing a Shipment:
-Pull pattern(s) from storage box
-Affix icpa sticker lower left to all patterns. (if we have any left.)
-From mailing cart get a 7 ½ x 10 ½ manila envelope.
-Affix (2.25 x 4) label with lafred return address to top left corner
-Write customer’s shipping address legibly
-Pack envelope with: customer’s copy of invoice with credit card receipt and pattern(s). Seal envelope.
+### Preparing a Shipment:
+1. Pull pattern(s) from storage box.
+2. Affix icpa sticker lower left to all patterns. (if we have any left.)
+3. From mailing cart get a 7 ½ x 10 ½ manila envelope.
+4. Affix (2.25 x 4) label with lafred return address to top left corner.
+5. Write customer’s shipping address legibly.
+6. Pack envelope with: customer’s copy of invoice with credit card receipt and pattern(s). Seal envelope.
 
 
-
-
-
-
- 
 ## Wholesale Orders 
 
 ### Orders
 
-Get the order by phone, fax or email
-If it is a phone order, there will be a note from Fred with the info
-If it is a fax order, there will be a page faxed from the fax machine
-If it is an email, print out the email from the computer
-Pull the patterns they ordered from boxes in office or garage
-Pack in a box – use the smallest box possible and stuff with paper or popcorn if there is a lot of room in the box. For small orders, a priority mail envelope can be used instead of a box
-Tape up the box and address the box using a small or large address label. Get the address of the wholesale customer from the order itself (email or fax) or from the rolodex
-Some wholesale accounts have ups accounts. It will say on the order if it should be shipped ups, or on the rolodex card it will say to ship by ups
-To send a package out ups. Fill out the ups ground shipping document (sections 1 & 2)
-Mailing packages:
-Mail regular packages and envelopes at the post office. Send out priority mail and get a receipt
-For very small orders of 3 patterns or less – use a manila mailing envelope and mail at the post office - regular mail (not priority mail) and get a receipt 
-Mail ups packages at postal plus and get a receipt
+1. Get the order by phone, fax or email
+   * If it is a phone order, there will be a note from Fred with the info.
+   * If it is a fax order, there will be a page faxed from the fax machine.
+   * If it is an email, print out the email from the computer.
+2. Pull the patterns they ordered from boxes in office or garage.
+3. Pack in a box – use the smallest box possible and stuff with paper or popcorn if there is a lot of room in the box. For small orders, a priority mail envelope can be used instead of a box.
+4. Tape up the box and address the box using a small or large address label. Get the address of the wholesale customer from the order itself (email or fax) or from the rolodex.
+5. Some wholesale accounts have ups accounts. It will say on the order if it should be shipped ups, or on the rolodex card it will say to ship by ups
+   * To send a package out ups. Fill out the ups ground shipping document (sections 1 & 2).
+6. Mailing packages
+   * Mail regular packages and envelopes at the post office. Send out priority mail and get a receipt
+   * For very small orders of 3 patterns or less – use a manila mailing envelope and mail at the post office - regular mail (not priority mail) and get a receipt 
+   * Mail ups packages at postal plus and get a receipt
  
 ### Invoicing Wholesale Accounts
 
-Open QuickBooks pro
-Click on “create invoice”
-Type in the name and address of the wholesale account
-The computer automatically fills in the date and invoice #
-Fill in the item field by clicking on the small arrow box. A drop down box will appear with the names of the patterns. Click on the name of the pattern they have ordered
-Fill in the quantity. Computer automatically fills in the price
-When done adding patterns, click on the small arrow box again and click on “shipping”
-From the post office receipt find the shipping cost and fill in the price of shipping under “amount”
-Enter a customer message by clicking on the arrow for the drop down box and click on “thank you for your business”
- to print the invoice – click on “print” and print out two copies
-Sometimes wholesale accounts do not need an invoice printed because they are selling the patterns on consignment. For these accounts, you don’t need to print out the invoice. Just click the “save” button and it will save all of the info that you imputed
-To start another invoice, click on the “next” button. This will save the invoice that you have just done and start a new one
- File the post office receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet.
- once invoices are printed
-One copy gets sent to the wholesale account. Put invoice in a business envelope with the wholesale account’s address and our return address stamp in mailing cart
-Second copy gets stapled to the phone, email or fax order and file in the accounts receivable folder
+1. Open QuickBooks pro.
+2. Click on “create invoice”.
+3. Type in the name and address of the wholesale account.
+4. The computer automatically fills in the date and invoice #.
+5. Fill in the item field by clicking on the small arrow box. A drop down box will appear with the names of the patterns. Click on the name of the pattern they have ordered.
+6. Fill in the quantity. Computer automatically fills in the price.
+7. When done adding patterns, click on the small arrow box again and click on “shipping”.
+8. From the post office receipt find the shipping cost and fill in the price of shipping under “amount”.
+9. Enter a customer message by clicking on the arrow for the drop down box and click on “thank you for your business”.
+10. To print the invoice – click on “print” and print out two copies.
+   * Sometimes wholesale accounts do not need an invoice printed because they are selling the patterns on consignment. For these accounts, you don’t need 
+     to print out the invoice. Just click the “save” button and it will save all of the info that you imputed.
+11. To start another invoice, click on the “next” button. This will save the invoice that you have just done and start a new one.
+12. File the post office receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. 
+    Once invoices are printed.
+   * One copy gets sent to the wholesale account. Put invoice in a business envelope with the wholesale account’s address and our return address stamp in 
+     mailing cart.
+   * Second copy gets stapled to the phone, email or fax order and file in the accounts receivable folder.
  
 ### QuickBooks
 

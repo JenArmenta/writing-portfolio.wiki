@@ -1,6 +1,6 @@
 # Odoo Software User Guide
 
-_**This is part of a User Guide I co-wrote with our CEO to help our team learn how to use our new CRM. Odoo is an ERP and CRM that helped us keep track of customer base. This version was created using Markdown.**_
+_**This is part of an User Guide I co-wrote with our CEO to help our business team learn how to use our new software, Odoo. Odoo is an ERP and CRM that helped us keep track of customer base. This version was created using Markdown.**_
 
 
 ## Table of Contents 

@@ -1,6 +1,15 @@
-# Odoo Employee Training Guide
+# Odoo Software User Guide
 
-_**This is a User Training Guide that I co-wrote with our CEO to help our company learn how to use our new CRM. Odoo is an ERP and CRM that we started using to keep track of our customer base. This version was created using Markdown.**_
+_**This is part of a User Guide I co-wrote with our CEO to help our team learn how to use our new CRM. Odoo is an ERP and CRM that helped us keep track of customer base. This version was created using Markdown.**_
+
+
+# Table of Contents 
+1. [Tags](#Tags)
+2. [Leads](#Leads)
+3. [Opportunities](#Leads)
+4. [Contact Information](#Leads)
+5. [Activities](#Leads)
+
 
 ## Tags
 
@@ -40,9 +49,7 @@ Each opportunity is followed up by a team member to spend time understanding wha
 
 ![5  Lead to Opportunity](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/cc76d586-08d5-4273-aa83-257ad50f4b0a)
 
-**Creating Opportunities**: When creating an opportunity directly in your pipeline, click on the “Create” button. (Example E) 
-
-The customer name should start with the business name, then a comma, then the contact person’s first and last name (if you have their name.) (Example F)
+**Creating Opportunities**: When creating an opportunity directly in your pipeline, click on the “Create” button. (Example E) The customer name should start with the business name, then a comma, then the contact person’s first and last name (if you have their name.) (Example F)
 
 
 ![6  Creating Opportunities](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/a9f06e27-9d04-40b9-98ee-cef143c57b9b)
@@ -60,9 +67,7 @@ It may be necessary to update contact information as we nurture an opportunity a
 
 ![8  Contact Information](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/908048fb-51c2-4720-b4df-66aaaf8c2b6b)
 
-The Contacts database has a two tier structure: company and people. People are associated with a company.
-
-As your relationship matures you may have many people associated with this business. 
+The Contacts database has a two tier structure: company and people. People are associated with a company. As your relationship matures you may have many people associated with this business. 
 
 For example: 1) the owner who signs the master agreement; 2) the OJT supervisor; and 3) the payroll clerk who submits the OJT invoice. 
 When you click on “Edit”, you will see an “Add” link that allows you to enter all of the different people you are working with.  

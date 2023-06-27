@@ -1,49 +1,30 @@
 # Jennifer's Writing Portfolio  
 
-This wiki contains highlights from my career and was written using Markdown.
-This repository serves as a portfolio for my technical writing.
-This repository houses a collection of my written works, primarily consisting of pieces from Git and GitHub workshops, as well as my personal experiences utilizing these platforms.
+Welcome to my writing portfolio! This wiki includes technical writing samples, as well as several business writing samples. These pages were all created using Markdown.
 
-Documentation types
-My technical writing samples are categorized into the following documentation types:
+<br>
 
-Explainers
-How tos
-Quick start guides
-Reference guides
-Tutorials
+**Documentation Types:**
 
-
-Highly skilled technical writer, proficient with delivering accurate, high-quality documentation. Proven ability for creating SOP’s, training manuals, reports, and software user guides. 
-
+My writing experience include SOP’s, process documentation, training manuals, audit reports, employee handbooks, articles, and software user guides.
 
 ## Technical Writing and Editing 
-* Wrote software documentation user-guides and trained departmental employees on the new CRM, Odoo.
+* Composed Standard Operating Procedures (SOPs) and process documentation for numerous companies.
+* Wrote a software user-guide and trained employees on our non-profit's new CRM, Odoo.
 * Edited lengthy technical audit reports for industrial smelters applying to the RMI Conflict-free Sourcing Program.
-* Employee Handbooks
-* SOPs for various companies
+* Created several employee handbooks for past employers.
+
 
 ## Additional Writing and Editing Projects
-* Deb articles and editing
-* Numerous job descriptions
-* Published articles
+* Authored and edited online articles with an emphasis on sustainability and employee engagement for Mattel Corporation and UCSF.
+* Provided exceptional content writing, editing, and research for multiple clients’ eco-focused websites. 
+* Professional industry article published.
 
 ## Skills and Tools
 - GitHub, Chrome Developer Tools, Visual Studio Code, Code Sandbox
 - Confluence, Microsoft Teams, Slack, Google Suite, Microsoft Word, Excel, PowerPoint, Photoshop, Canva
 - HTML, CSS, GIT, Markdown, command line 
 - Certified Scrum Master
-
-
-**PROJECT MANAGEMENT**: Collaborated with SCB CEO and Workforce Development Manager in project strategy sessions to define company mission and scope, and workforce programs for the coming year. 
-- **MULTI-FUNCTIONAL TEAM COLLABORATION**: Worked with MVA Executive Director, various managers, and internal and external partners on projects that advanced the company mission.
-- **RELATIONSHIP BUILDING**: Increased department productivity by partnering with team members and management to define new SOPs and write corresponding training documentation.
-Expertise and natural talent for translating complex ideas and processes into simple, easy to digest terms. Recognized for outstanding interpersonal and communication skills with the ability to work effectively with cross functional teams, at all organizational levels.
-
-
-
-
-
 
 
 Technical writing and editing | Proofreading | High quality documentation

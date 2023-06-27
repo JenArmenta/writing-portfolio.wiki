@@ -1,3 +1,7 @@
+# La Fred Procedural Manual
+
+Pattern Design
+
 ## Types of pattern orders
 
 ### Individual Orders

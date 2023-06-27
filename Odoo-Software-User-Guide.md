@@ -3,7 +3,7 @@
 _**This is part of a User Guide I co-wrote with our CEO to help our team learn how to use our new CRM. Odoo is an ERP and CRM that helped us keep track of customer base. This version was created using Markdown.**_
 
 
-# Table of Contents 
+## Table of Contents 
 1. [Tags](#Tags)
 2. [Leads](#Leads)
 3. [Opportunities](#Leads)

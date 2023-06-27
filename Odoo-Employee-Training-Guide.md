@@ -1,6 +1,6 @@
-# Employee Odoo Training Guide
+# Odoo Employee Training Guide
 
-_**This is a User Training Guide that I co-wrote with our CEO to help our team learn how to use our new CRM. Odoo is an ERP and CRM that we started using to keep track of our customers. This version was created using Markdown**_
+_**This is a User Training Guide that I co-wrote with our CEO to help our company learn how to use our new CRM. Odoo is an ERP and CRM that we started using to keep track of our customer base. This version was created using Markdown**_
 
 ## Tags
 

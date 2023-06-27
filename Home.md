@@ -14,11 +14,10 @@ My writing experience include SOP’s, process documentation, training manuals, 
 * Edited lengthy technical audit reports for industrial smelters applying to the RMI Conflict-free Sourcing Program.
 * Created several employee handbooks for past employers.
 
-
 ## Additional Writing and Editing Projects
 * Authored and edited online articles with an emphasis on sustainability and employee engagement for Mattel Corporation and UCSF.
 * Provided exceptional content writing, editing, and research for multiple clients’ eco-focused websites. 
-* Professional industry article published.
+* Published a professional industry article in the NDCA's Career Convergence Magazine.
 
 ## Skills and Tools
 - GitHub, Chrome Developer Tools, Visual Studio Code, Code Sandbox

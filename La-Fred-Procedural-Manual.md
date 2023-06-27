@@ -70,22 +70,6 @@ Mailing packages:
 Mail regular packages and envelopes at the post office. Send out priority mail and get a receipt
 For very small orders of 3 patterns or less – use a manila mailing envelope and mail at the post office - regular mail (not priority mail) and get a receipt 
 Mail ups packages at postal plus and get a receipt
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
  
 ### Invoicing Wholesale Accounts
 
@@ -105,11 +89,6 @@ To start another invoice, click on the “next” button. This will save the inv
  once invoices are printed
 One copy gets sent to the wholesale account. Put invoice in a business envelope with the wholesale account’s address and our return address stamp in mailing cart
 Second copy gets stapled to the phone, email or fax order and file in the accounts receivable folder
-
- 
-
-
-
  
 ### QuickBooks
 
@@ -124,7 +103,6 @@ Fill in amount of check
 Tab to payment method and choose check and add amount
 Click ok
 
-
 **To check outstanding customer balances**
 Go to QuickBooks and click on “customer” icon
 Every outstanding bill will also have a paper invoice in the “accounts receivable” file
@@ -133,10 +111,6 @@ From the list, click on the unpaid balance (usually at the bottom of the list)
 Click on the invoice and then change the customer message to “past due, please remit”.
 Print one and circle the past due message with red pen before mailing.
 Mail to customer
-
-
-
- 
  
 ## Inventory Spreadsheet
 
@@ -164,14 +138,6 @@ To figure out the subtotal: some places give her a discount. You will need to fi
 9. When you are done filling out the inventory spreadsheet file the receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. 
 
 
-
-
-
-
-
-
-
- 
 ## Trunk Shows
 
 Usually trunk shows are for stores that are new or long-term customers that are moving. Trunk shows help to sell more patterns.
@@ -257,26 +223,24 @@ Dolly (if necessary)
 Extra hangers
 Price tags for inventory
 
- 
-Office Duties
 
-1. Answering emails
-	a. Requests for information
-	b. Teaching requests
-	c. General questions
-2. Accounting
-	a. Pay monthly bills – move to online bill pay (need to do)
-End of the month/quarter preparation for bookkeeper  - putting
-      together: 	
-1. Checks
-		2. Receipts
-		3. Deposits
-		4. Bank statements
-		5. Credit card statements
-6. Statements from credit card merchants for customers who      buy online
-3. Event finances
-Collect and record all expenses and profits from classes and
-      tradeshows on event finance record sheet (need to create)
+## Office Duties
+
+Answering emails
+Requests for information
+Teaching requests
+General questions
+Accounting
+Pay monthly bills – move to online bill pay (need to do)
+End of the month/quarter preparation for bookkeeper - putting together: 	
+* Checks
+* Receipts
+* Deposits
+* Bank statements
+* Credit card statements
+Statements from credit card merchants for customers who buy online
+Event finances
+Collect and record all expenses and profits from classes and tradeshows on event finance record sheet (need to create)
 4. Database
 	a. Update database as needed
 5. Order supplies

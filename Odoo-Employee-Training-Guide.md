@@ -25,9 +25,8 @@ Unless you have worked with the company before, you will need to click the box f
 
 Clicking on “Create Opportunity” will create an Opportunity Card that you can then edit with additional information about the customer. (Example D)
 
+![3  Create a New Customer](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/6a41f255-fd9a-4a19-89c3-939c9423f7ef)
 
-
-**Lost Leads**: Mark a lead as lost after attempting to contact them 4 times. Below in the log notes you can see a list of what type of contact was made: phone call, email, phone call, dropped off business card and final email. (See 1 – 5)
 
 ## Opportunity
 
@@ -35,20 +34,31 @@ Clicking on “Create Opportunity” will create an Opportunity Card that you ca
 
 Each opportunity is followed up by a team member to spend time understanding what the talent pool needs are for the business and/or interest in being a training site. 
 
+![4  Opportunities](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/053aa136-0da0-46b4-8930-80a55aae9497)
+
 **Lead to Opportunity**: When you move a Lead to an Opportunity, edit the Opportunity from the name of the lead (source & business) to one of the Opportunity names (i.e. Orientation, OJT – Dishwasher, WEX/TJ - Receptionist). Double check that the company and contact information is correct. 
+
+![5  Lead to Opportunity](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/cc76d586-08d5-4273-aa83-257ad50f4b0a)
 
 **Creating Opportunities**: When creating an opportunity directly in your pipeline, click on the “Create” button. (Example E) 
 
 The customer name should start with the business name, then a comma, then the contact person’s first and last name (if you have their name.) (Example F)
-Opportunity Card: You need to click “Edit” to log information you receive about the business.
 
-* Opportunity name: Orientation, OJT, WEX/TJ, YIS Intern, Job Listing, Industry Tour, HS Speaker
-* Obligation amounts: WEX, TJ, OJTs = $3,000; OSY Interns = $500; All other opportunities are $0.
+
+![6  Creating Opportunities](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/a9f06e27-9d04-40b9-98ee-cef143c57b9b)
+
+**Opportunity Card**: You need to click “Edit” to log information you receive about the business.
+* **Opportunity name**: Orientation, OJT, WEX/TJ, YIS Intern, Job Listing, Industry Tour, HS Speaker
+* **Obligation amounts**: WEX, TJ, OJTs = $3,000; OSY Interns = $500; All other opportunities are $0.
 Click “Save” when done entering in Opportunity information (or data will be lost).
+
+![7  Opportunity Card](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/a6b818f8-61bc-435e-a7db-d4cdf7a58e85)
 
 ## Contact Information
 
 It may be necessary to update contact information as we nurture an opportunity and relationship with a company. To update contact information, click on the “customer name link” on your opportunity card. 
+
+![8  Contact Information](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/908048fb-51c2-4720-b4df-66aaaf8c2b6b)
 
 The Contacts database has a two tier structure: company and people. People are associated with a company.
 
@@ -59,6 +69,8 @@ When you click on “Edit”, you will see an “Add” link that allows you to 
 
 When you click on “Add” it will open the individual contact card. 
 
+![9  Edit and Add Contacts](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/a0036d1c-7cab-49f4-a16e-eb38436265b0)
+
 After entering the contact information you can:
 
 * “Save & Close” - takes you back to the company card.
@@ -67,7 +79,7 @@ After entering the contact information you can:
 
 Once you are back to the company card Click “Save” (or data will be lost).
 
-
+![10  Contact Cards](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/d302bff0-07e2-4976-837a-8e3462c4a8f0)
 
 
 

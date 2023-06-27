@@ -12,13 +12,20 @@ When entering in a new company into Odoo, add all Leads and Opportunities as eit
 
 Leads can be created individually or imported in bulk. If imported in bulk either prepopulate with the “user_id” or add a tag as “unassigned”. (As stated above, be sure to add the tag “WWP” or “SOWIB”. 
 
+![1  Creating a Lead](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/56d5c459-5143-4dca-a724-5d51847ec062)
+
 **Creating a Lead**: When creating and naming leads, use the source of the lead and name of business (Example A). A lead becomes an opportunity when there is interest on behalf of the business to meet with the business service representative for an orientation to services.  
 
-**Converting a Lead to an Opportunity**: When converting a Lead to an Opportunity, click “Convert to Opportunity”. (Example B)
+**Converting a Lead to an Opportunity**: When converting a Lead to an Opportunity, click “Convert to Opportunity." (Example B)
+
+![2  Converting a Lead to an Opportunity](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/94a90dfa-4ca1-4d05-bf56-13f1b05bc740)
+
 
 Unless you have worked with the company before, you will need to click the box for “Create a New Customer.” (Example C)
 
 Clicking on “Create Opportunity” will create an Opportunity Card that you can then edit with additional information about the customer. (Example D)
+
+
 
 **Lost Leads**: Mark a lead as lost after attempting to contact them 4 times. Below in the log notes you can see a list of what type of contact was made: phone call, email, phone call, dropped off business card and final email. (See 1 – 5)
 

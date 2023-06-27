@@ -1,6 +1,6 @@
 # Odoo Employee Training Guide
 
-_**This is a User Training Guide that I co-wrote with our CEO to help our company learn how to use our new CRM. Odoo is an ERP and CRM that we started using to keep track of our customer base. This version was created using Markdown**_
+_**This is a User Training Guide that I co-wrote with our CEO to help our company learn how to use our new CRM. Odoo is an ERP and CRM that we started using to keep track of our customer base. This version was created using Markdown.**_
 
 ## Tags
 
@@ -28,7 +28,7 @@ Clicking on “Create Opportunity” will create an Opportunity Card that you ca
 ![3  Create a New Customer](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/6a41f255-fd9a-4a19-89c3-939c9423f7ef)
 
 
-## Opportunity
+## Opportunities
 
 **Definition – Opportunity**: While a lead represents a prospect yet to be qualified, an opportunity represents a business with whom we have engaged: orientation, industry tours, HS Guest Speaker, OJT, WEX/TJ.
 
@@ -81,6 +81,19 @@ Once you are back to the company card Click “Save” (or data will be lost).
 
 ![10  Contact Cards](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/d302bff0-07e2-4976-837a-8e3462c4a8f0)
 
+## Activities (Services)
 
+**Logging Business Activities**: Activities, or services, are shown as a progression: Initial Contract, Orientation, Eligibility, Employer Agreement/LOS, WEX/TJ, OJT, HIPPO LOS, and Internship. The services are directly related to reporting of contract deliverables.
 
+A core element to efficient business services customer flow is to always enter an “activity” for your next action step with the employer. Each action step will be associated with a date.
 
+![11  Activities](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/b1f9e5ec-95ee-449d-a69e-f1897a098dc4)
+
+**Activity Card**: Below is an example of an activity card. In this scenario, I have documented the call I had with the employer. I will click “Done and Schedule Next” so that I can move to the next Activity Card to document the upcoming meeting where the employer will be interviewing the three candidates.
+ 
+![12  Activity Card](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/6d7e6271-59a2-42af-a6cb-7e983c6b944e)
+
+The bar below functions is a Task Dashboard. At a quick glance you can see that only half of your opportunities have an associated next step (activity). 
+Red indicates an activity is past due. Green means it is in the future. 
+
+![13  Task Bar](https://github.com/JenArmenta/technical-writing-portfolio/assets/103537660/f2a88e26-5084-4d14-bb77-4755e0d17bd3)

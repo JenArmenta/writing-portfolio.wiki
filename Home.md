@@ -1,6 +1,6 @@
 # Jennifer's Writing Portfolio  
 
-Welcome to my writing portfolio! This wiki includes technical writing samples, as well as several business writing samples. These pages were all created using Markdown.
+Welcome to my writing portfolio! This wiki includes technical writing samples, as well as several business writing samples. All pages were manually created using Markdown.
 
 <br>
 

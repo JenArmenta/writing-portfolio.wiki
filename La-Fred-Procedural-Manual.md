@@ -2,6 +2,77 @@
 
 _**La Fred is a former client and pattern design firm. I was hired to write a procedural manual for her and her employees. This a part of the manual which consisted of over 25 pages. Her collection can be seen [here](Https://sewingpatterns.com/collections/la-fred). This version was created using Markdown.**_
 
+## Office Duties
+
+1. Answering emails
+   * Requests for information
+   * Teaching requests
+   * General questions
+2. Accounting
+   * Pay monthly bills
+   * End of the month/quarter preparation for bookkeeper - putting together: checks, receipts, deposits, bank statements, credit card statement.
+3. Event finances
+   * Collect and record all expenses and profits from classes and tradeshows on event finance record sheet.
+4. Database
+   * Update database as needed.
+5. Order supplies
+   * Keep track of all supplies and note when something is out or low.
+   * Order new supplies through catalog or online system.    
+6. Professional organizations - Keep current with all emails and calls associated with professional organization.
+   * PACC - professional association of custom clothiers
+   * IPCA - independent pattern company alliance
+7. Website 
+   * Email marketing 
+   * Updates for website
+8. Get signs made for all new patterns
+
+
+
+## Pattern Development
+Steps to take to create a pattern:
+
+Create the prototype of the pattern
+A. Work with the pattern maker
+Give the pattern a name
+Make prototype garment
+Work with the pattern maker
+Send (what) to pattern maker for size grading
+Write instructions for pattern
+Take samples to illustrator for cover of pattern envelope
+Test graded pattern in smallest and largest sizes
+Send pattern instructions and sketches to the graphic designer for instructions sheet and pattern envelope
+Get pattern tested
+Make any necessary changes to the pattern
+Write up the info for the inside of the envelope
+Send to the graphic designer
+Make sure that the graphic designer and pattern maker talk
+ approve pattern envelope, once returned from graphic designer
+ pattern, guide sheet and envelope:
+Get approval on all pieces
+Pattern maker prints pattern on velum and emails it to us
+Check over for any mistakes
+Get pattern printed with McCall’s
+Call McCall’s and tell them the pattern is on the way
+We mail velum pattern to McCall’s for printing
+Graphic designer emails envelope and guide sheet to McCall’s
+Expect shipment of patterns from McCall’s
+Add description of pattern and information about it to the pattern binder
+
+
+## New Pattern Sales
+Steps to take every time a new pattern comes out
+Fill pre-orders
+Find out postage for one full pattern envelope (as postage is constantly changing)
+Purchase enough postage for all pre-orders
+Contact all wholesale accounts
+Create new wholesale account contact sheet using the “wholesale account contact sheet template. 
+Call all wholesale accounts and take orders. Fill in contact sheet completely
+Fill order and update contact sheet with how many sent and date, etc.
+Make color copies of new pattern envelope – front and back
+Send color copies to wholesale accounts as requested
+Send pattern to web designer (Ann) to update the website
+Email la Fred mailing list with marketing email announcing the new pattern
+
 ## Types of Pattern Orders
 
 ### Individual Orders
@@ -122,6 +193,35 @@ Description of item(s)
    * 30% discount = price x .70
 7. When you are done filling out the inventory spreadsheet file the receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. 
 
+## Ongoing Local Classes 
+
+1. Contacting entities that want Fred to teach
+   * Call on phone
+   * Respond to e-mails
+   * Send out promotional packet
+   * Write up class descriptions 
+   * Follow-up for calls, send handouts, etc. 
+   * Write supplies lists
+2. Preparation
+   * Make samples
+   * Write handouts and send master to sponsor
+   * Make overheads and other visual aids
+   * Pull samples and hand-outs from filing boxes where stored
+   * Pack up for classes
+
+3.  Day of class
+	a. Review outline
+	b. Pack correct samples, overheads and other visuals
+	c. Hands-on class:  pack sewing supplies, fabric, etc.
+	e. Bring correct garments
+	f. Prepare garments and get dressed 
+	g. Local classes - pack lunch or dinner
+4.  Post class
+	a. Return materials to carrying basket
+	b. Re-bag garments and pack in trunk	
+C. Un-bag garments and unload basket - return everything to its place
+
+ 
 
 ## Trunk Shows
 
@@ -209,109 +309,6 @@ Usually trunk shows are for stores that are new or long-term customers that are 
    * Price tags for inventory
 
 
-## Office Duties
-
-1. Answering emails
-   * Requests for information
-   * Teaching requests
-   * General questions
-2. Accounting
-   * Pay monthly bills – move to online bill pay (need to do)
-   * End of the month/quarter preparation for bookkeeper - putting together: checks, receipts, deposits, bank statements, credit card statements
-3. Event finances
-   * Collect and record all expenses and profits from classes and tradeshows on event finance record sheet (need to create)
-4. Database
-   * Update database as needed
-5. Order supplies
-   * Keep track of all supplies and note when something is out or low
-   * Order new supplies through catalog or online system.    
-6. Professional organizations - Keep current with all emails and calls associated with professional organizations
-   * PACC - professional association of custom clothiers
-   * IPCA - independent pattern company alliance
-
-Website 
-Marketing 
-Email marketing	
-Updates for website
-Back up disk
-Back up files every other week
-Get signs made for new patterns
-
-
-## Ongoing Local Classes 
-
-1. Contacting entities that want Fred to teach
-	a. Call on phone
-	b. Respond to e-mails
-	c. Send out promotional packet
-	d. Write up class descriptions 
-	e. Follow-up for calls, send handouts, etc. 
-F. Write supplies lists
-2.  Preparation
-	a. Make samples
-	b. Write handouts and send master to sponsor
-	c. Make overheads and other visual aids
-	d. Pull samples and hand-outs from filing boxes where stored
-	e. Pack up for classes
-		i.  Bag up garments
-		ii.  Load up baskets and car
-3.  Day of class
-	a. Review outline
-	b. Pack correct samples, overheads and other visuals
-	c. Hands-on class:  pack sewing supplies, fabric, etc.
-	e. Bring correct garments
-	f. Prepare garments and get dressed 
-	g. Local classes - pack lunch or dinner
-4.  Post class
-	a. Return materials to carrying basket
-	b. Re-bag garments and pack in trunk	
-C. Un-bag garments and unload basket - return everything to its place
-
- 
-## Pattern Development
-Steps to take to create a pattern:
-
-Create the prototype of the pattern
-A. Work with the pattern maker
-Give the pattern a name
-Make prototype garment
-Work with the pattern maker
-Send (what) to pattern maker for size grading
-Write instructions for pattern
-Take samples to illustrator for cover of pattern envelope
-Test graded pattern in smallest and largest sizes
-Send pattern instructions and sketches to the graphic designer for instructions sheet and pattern envelope
-Get pattern tested
-Make any necessary changes to the pattern
-Write up the info for the inside of the envelope
-Send to the graphic designer
-Make sure that the graphic designer and pattern maker talk
- approve pattern envelope, once returned from graphic designer
- pattern, guide sheet and envelope:
-Get approval on all pieces
-Pattern maker prints pattern on velum and emails it to us
-Check over for any mistakes
-Get pattern printed with McCall’s
-Call McCall’s and tell them the pattern is on the way
-We mail velum pattern to McCall’s for printing
-Graphic designer emails envelope and guide sheet to McCall’s
-Expect shipment of patterns from McCall’s
-Add description of pattern and information about it to the pattern binder
-
-
-## New Pattern Sales
-Steps to take every time a new pattern comes out
-Fill pre-orders
-Find out postage for one full pattern envelope (as postage is constantly changing)
-Purchase enough postage for all pre-orders
-Contact all wholesale accounts
-Create new wholesale account contact sheet using the “wholesale account contact sheet template. 
-Call all wholesale accounts and take orders. Fill in contact sheet completely
-Fill order and update contact sheet with how many sent and date, etc.
-Make color copies of new pattern envelope – front and back
-Send color copies to wholesale accounts as requested
-Send pattern to web designer (Ann) to update the website
-Email la Fred mailing list with marketing email announcing the new pattern
 
 
 

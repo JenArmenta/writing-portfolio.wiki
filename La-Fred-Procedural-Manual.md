@@ -70,13 +70,10 @@ These are orders from Fred’s wholesale accounts. (I.e. Fabric stores and sewin
 8. From the post office receipt find the shipping cost and fill in the price of shipping under “amount”.
 9. Enter a customer message by clicking on the arrow for the drop down box and click on “thank you for your business”.
 10. To print the invoice – click on “print” and print out two copies.
-   * Sometimes wholesale accounts do not need an invoice printed because they are selling the patterns on consignment. For these accounts, you don’t need 
-     to print out the invoice. Just click the “save” button and it will save all of the info that you imputed.
+   * Sometimes wholesale accounts do not need an invoice printed because they are selling the patterns on consignment. For these accounts, you don’t need to print out the invoice. Just click the “save” button and it will save all of the info that you imputed.
 11. To start another invoice, click on the “next” button. This will save the invoice that you have just done and start a new one.
-12. File the post office receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. 
-    Once invoices are printed.
-   * One copy gets sent to the wholesale account. Put invoice in a business envelope with the wholesale account’s address and our return address stamp in 
-     mailing cart.
+12. File the post office receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. Once invoices are printed.
+   * One copy gets sent to the wholesale account. Put invoice in a business envelope with the wholesale account’s address and our return address stamp in mailing cart.
    * Second copy gets stapled to the phone, email or fax order and file in the accounts receivable folder.
  
 ### QuickBooks
@@ -94,169 +91,153 @@ These are orders from Fred’s wholesale accounts. (I.e. Fabric stores and sewin
 
 **To Check Outstanding Customer Balances**
 1. Go to QuickBooks and click on “customer” icon.
-2. Every outstanding bill will also have a paper invoice in the “accounts receivable” file.
-3. Click on the customer name.
-4. From the list, click on the unpaid balance (usually at the bottom of the list).
-5. Click on the invoice and then change the customer message to “Past Due, Please Remit”.
-6. Print one and circle the past due message with red pen before mailing..
-7. Mail to customer.
+   * Every outstanding bill will also have a paper invoice in the “accounts receivable” file.
+2. Click on the customer name.
+3. From the list, click on the unpaid balance (usually at the bottom of the list).
+4. Click on the invoice and then change the customer message to “Past Due, Please Remit”.
+5. Print one and circle the past due message with red pen before mailing..
+6. Mail to customer.
  
 ## Inventory Spreadsheet
 
-We keep track of all inventory we have by using the inventory spreadsheet and fabric binder. To record new inventory in inventory spreadsheet:
+We keep track of all inventory we have by using the inventory spreadsheet. To record new inventory in inventory spreadsheet:
 
-Open hard drive on Fred’s computer
-Open Fred’s stuff folder
-Open inventory spreadsheets folder
-Click on the appropriate file: clasps, buttons, fabric, notions, or thread.
-A. Thread should be recorded by color and number. For example: two pinks, #769. 
-Fill in all of the categories on the spreadsheet using the receipt from the purchase. Categories include:
+1. Go to "Fred’s Stuff" folder.
+2. Open inventory spreadsheets folder.
+3. Click on the appropriate file: clasps, buttons, fabric, notions, or thread.
+   * Thread should be recorded by color and number. For example: two pinks, #769. 
+4. Fill in all of the categories on the spreadsheet using the receipt from the purchase. Categories include:
 Description of item(s)
-Place purchased
-Date of item(s) purchased
-Subtotal (including any discount she received)
-Tax and/or shipping per item (figure out tax per item. Tax will   vary depending on what county she buys it in. See county tax sheet)
-Total cost of purchase
-Total cost per item
-To figure out price per yard: use a calculator to divide the total price by the number of yards bought.
-To figure out the subtotal: some places give her a discount. You will need to figure out the discount price by taking the price of the item and multiplying it by the discount%:
-10% discount = price x .90
-20% discount = price x .80
-25% discount = price x .75
-30% discount = price x .70
-9. When you are done filling out the inventory spreadsheet file the receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. 
+   * Place purchased
+   * Date of item(s) purchased
+   * Subtotal (including any discount she received)
+   * Tax and/or shipping per item (figure out tax per item. Tax will   vary depending on what county she buys it in. See county tax sheet)
+   * Total cost of purchase
+   * Total cost per item
+5. To figure out price per yard: use a calculator to divide the total price by the number of yards bought.
+6. To figure out the subtotal: some places give her a discount. You will need to figure out the discount price by taking the price of the item and multiplying it by the discount%:
+   * 10% discount = price x .90
+   * 20% discount = price x .80
+   * 25% discount = price x .75
+   * 30% discount = price x .70
+7. When you are done filling out the inventory spreadsheet file the receipt in the credit card, cash or check folder (depending on how she paid for it) in the bottom of the black file cabinet. 
 
 
 ## Trunk Shows
 
 Usually trunk shows are for stores that are new or long-term customers that are moving. Trunk shows help to sell more patterns.
 
-Contact fabric store owner to find out what kinds of garments they want (Fred will do this)
-Decide on what sample garments to send, by printing out the trunk show garment list and circle the garments to send (Fred will do this)
-Pull out all garments from closet
-Update trunk show template (file is on the hard drive in the Fred’s stuff folder. Then open up the trunk show folder. Click on the trunk show template.)
-Create a new file for the new trunk show and save as the new trunk show name, which is the name of the fabric store having the show and the date of the show. 
-List patterns in alphabetical order
-Put in a description for the garment (descriptions of garments can be found in the trunk show garment list, also in the trunk show folder) 
-Bold all garments on the trunk show garment list that are being pulled (so we know what garments are not available for other shows.)
-List the size
-Print out 2 copies – one copy gets sent with the trunk show and one gets put in the trunk show folder (located in the bottom of the black file cabinet)
-Make sure all garments that are being sent have tags on them and each garment should have a number. (tags are in clear in on bookshelf)
-Make sure all garments are ironed
-Put contact info sticker on all hangers
-Bag all garments in plastic bags. (Bags found in sample garment closet.) Bag items together by pattern style.
-Pack box with: garments, trunk show form, “return all hangers” sign and seal box.
-Ship box to fabric store from the post office ship as priority mail, get insurance ($1000.00 total amount or if there are two boxes, $500.00 for each box), and a delivery confirmation
-Returned trunk shows
-Take garments out of bags and put on hangers back on the sample rack in the closet
-Go to the trunk show garment list and un-bold the garments (to show that they have been returned.)
-Check off trunk show form in the trunk show folder (bottom of black file cabinet)
-Put bags away in baskets if returned
+1. Contact fabric store owner to find out what kinds of garments they want. (Fred will do this.)
+2. Decide on what sample garments to send, by printing out the trunk show garment list and circle the garments to send. (Fred will do this.)
+3. Pull out all garments from closet.
+4. Update trunk show template. (File is on the hard drive in the Fred’s stuff folder. Then open up the trunk show folder. Click on the trunk show template.)
+   * Create a new file for the new trunk show and save as the new trunk show name, which is the name of the fabric store having the show and the date of the show. 
+   * List patterns in alphabetical order.
+   * Put in a description for the garment. (Descriptions of garments can be found in the trunk show garment list, also in the trunk show folder.) 
+   * Bold all garments on the trunk show garment list that are being pulled. (So we know what garments are not available for other shows.)
+   * List the size.
+   * Print out 2 copies – one copy gets sent with the trunk show and one gets put in the trunk show folder. (Located in the bottom of the black file cabinet.)
+5. Make sure all garments that are being sent have tags on them and each garment should have a number. (tags are in clear in on bookshelf)
+6. Make sure all garments are ironed
+7. Put contact info sticker on all hangers
+8. Bag all garments in plastic bags. (Bags found in sample garment closet.) Bag items together by pattern style.
+9. Pack box with: garments, trunk show form, “return all hangers” sign and seal box.
+10. Ship box to fabric store from the post office ship as priority mail, get insurance ($1000.00 total amount or if there are two boxes, $500.00 for each box), and a delivery confirmation
+
+**Returned Trunk Shows**
+1. Take garments out of bags and put on hangers back on the sample rack in the closet.
+2. Go to the trunk show garment list and un-bold the garments. (To show that they have been returned.)
+3. Check off trunk show form in the trunk show folder. (Bottom of black file cabinet.)
+4. Put bags away in baskets if returned.
  
 ## Trade Show and Conference Preparation
 
-Travel reservations
-Hotel
-Airline ticket
-Car reservations, if needed
-Patterns
-Pack
-Ship to event
-Sample garments
-Pull garments and prep
-Pack in Fred’s suitcases or ship to event
-Personal belongings
-Pack in suitcases
-Class preparation (Fred)
-Read class brochure
-Create overheads/PowerPoint presentation
-Organize samples
-Order booth equipment
-Handouts
-Create new handout or update and print copies
-Send master to sponsor
-Pack display items
-Banner
-Ipca banner
-Stands for patterns
-Stands for printed materials
-Table covering
-Signs for new patterns
-15% discount sign
-Santa Fe photos
-Pack supplies
-Brochures
-Retreat flyers
-Handouts
-Pattern price sheet
-Sales sheet template
-Mailing list sign-up sheet
-Retreat registration form
-Projector and remotes
-Laser pointers (2) 
-Tool box
-Credit card machine and slips
-Calculator
-Cash box
-Get change at bank
-Sales book
-Display covers for after hours
-Hanging pattern container
-Misc. Inventory to sell (petersham, etc.)
-Fabric to sell (ship or pack)
-Petersham holder
-Random plastic bags and stickers
-Notebook
-Clipboard
-Dolly (if necessary)
-Extra hangers
-Price tags for inventory
+1. Travel reservations
+   * Hotel
+   * Airline ticket
+   * Car reservations, if needed
+2. Patterns
+   * Pack
+   * Ship to event
+3. Sample Garments
+   * Pull garments and prep
+   * Pack in Fred’s suitcases or ship to event
+4. Personal belongings - pack in suitcases
+5. Class preparation (Fred)
+   * Read class brochure
+   * Create overheads/PowerPoint presentation
+   * Organize samples
+6. Order booth equipment
+7. Handouts
+   * Create new handout or update and print copies
+   * Send master to sponsor
+8. Pack display items
+   * La Fred Banner
+   * IPCA banner
+   * Stands for patterns
+   * Stands for printed materials
+   * Table covering
+   * Signs for new patterns
+   * 15% discount sign
+   * Santa Fe photos
+9. Pack supplies
+   * Brochures
+   * Retreat flyers
+   * Handouts
+   * Pattern price sheet
+   * Sales sheet template
+   * Mailing list sign-up sheet
+   * Retreat registration form
+   * Projector and remotes
+   * Laser pointers (2) 
+   * Tool box
+   * Credit card machine and slips
+   * Calculator
+   * Cash box
+   * Get change at bank
+   * Sales book
+   * Display covers for after hours
+   * Hanging pattern container
+   * Misc. Inventory to sell (petersham, etc.)
+   * Fabric to sell (ship or pack)
+   * Petersham holder
+   * Random plastic bags and stickers
+   * Notebook
+   * Clipboard
+   * Dolly (if necessary)
+   * Extra hangers
+   * Price tags for inventory
 
 
 ## Office Duties
 
-Answering emails
-Requests for information
-Teaching requests
-General questions
-Accounting
-Pay monthly bills – move to online bill pay (need to do)
-End of the month/quarter preparation for bookkeeper - putting together: 	
-* Checks
-* Receipts
-* Deposits
-* Bank statements
-* Credit card statements
-Statements from credit card merchants for customers who buy online
-Event finances
-Collect and record all expenses and profits from classes and tradeshows on event finance record sheet (need to create)
+1. Answering emails
+   * Requests for information
+   * Teaching requests
+   * General questions
+2. Accounting
+   * Pay monthly bills – move to online bill pay (need to do)
+   * End of the month/quarter preparation for bookkeeper - putting together: checks, receipts, deposits, bank statements, credit card statements
+3. Event finances
+   * Collect and record all expenses and profits from classes and tradeshows on event finance record sheet (need to create)
 4. Database
-	a. Update database as needed
+   * Update database as needed
 5. Order supplies
-	a. Keep track of all supplies and note when something is out or low
-B. Order new supplies through catalog or online system
-    
-6. Professional organizations
-	a. Pacc - professional association of custom clothiers
-	b. Ipca - independent pattern company alliance
-1. Keep current with all emails and calls associated with
-    professional orgs
-7. Website 
-	a. Marketing 
-		1. Email marketing	
+   * Keep track of all supplies and note when something is out or low
+   * Order new supplies through catalog or online system.    
+6. Professional organizations - Keep current with all emails and calls associated with professional organizations
+   * PACC - professional association of custom clothiers
+   * IPCA - independent pattern company alliance
+
+Website 
+Marketing 
+Email marketing	
 Updates for website
-8. Back up disk
+Back up disk
 Back up files every other week
-9. Get signs made for new patterns
+Get signs made for new patterns
 
 
-
-
- 
-
-
-
- 
 ## Ongoing Local Classes 
 
 1. Contacting entities that want Fred to teach

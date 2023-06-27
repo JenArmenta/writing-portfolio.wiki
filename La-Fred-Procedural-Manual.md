@@ -332,16 +332,16 @@ c.	Graphic designer emails envelope and guide sheet to McCall’s
 
 **Steps to take every time a new pattern comes out.**
 1. Fill pre-orders
-2. Find out postage for one full pattern envelope (as postage is constantly changing)
-3. Purchase enough postage for all pre-orders
-4. Contact all wholesale accounts
-5. Create new wholesale account contact sheet using the “wholesale account contact sheet template. 
-6. Call all wholesale accounts and take orders. Fill in contact sheet completely
-7. Fill order and update contact sheet with how many sent and date, etc.
-8. Make color copies of new pattern envelope – front and back
-9. Send color copies to wholesale accounts as requested
-10. Send pattern to web designer (Ann) to update the website
-11. Email la Fred mailing list with marketing email announcing the new pattern
+   * Find out postage for one full pattern envelope (as postage is constantly changing)
+   * Purchase enough postage for all pre-orders
+2. Contact all wholesale accounts
+   *Create new wholesale account contact sheet using the “wholesale account contact sheet template. 
+   *Call all wholesale accounts and take orders. Fill in contact sheet completely
+   *Fill order and update contact sheet with how many sent and date, etc.
+3. Make color copies of new pattern envelope – front and back
+4. Send color copies to wholesale accounts as requested
+5. Send pattern to web designer (Ann) to update the website
+6. Email la Fred mailing list with marketing email announcing the new pattern
 
 
 

@@ -81,25 +81,25 @@ These are orders from Fred’s wholesale accounts. (I.e. Fabric stores and sewin
  
 ### QuickBooks
 
-**To add a check payment to quick books** 
-Go to mac hd icon
-Click on la Fred quick books
-Click on activities icon
-Click on received payments pull down
-Fill in customer job (list store name)
-Tab to date and fill in
-Fill in amount of check
-Tab to payment method and choose check and add amount
-Click ok
+**To add a check payment to QuickBooks** 
+1. Go to Mac HD icon.
+2. Click on La Fred QuickBooks.
+3. Click on activities icon.
+4. Click on received payments pull down.
+5. Fill in customer job (list store name).
+6. Tab to date and fill in.
+7. Fill in amount of check.
+8. Tab to payment method and choose check and add amount.
+9. Click okay.
 
-**To check outstanding customer balances**
-Go to QuickBooks and click on “customer” icon
-Every outstanding bill will also have a paper invoice in the “accounts receivable” file
-Click on the customer name
-From the list, click on the unpaid balance (usually at the bottom of the list)
-Click on the invoice and then change the customer message to “past due, please remit”.
-Print one and circle the past due message with red pen before mailing.
-Mail to customer
+**To Check Outstanding Customer Balances**
+1. Go to QuickBooks and click on “customer” icon.
+2. Every outstanding bill will also have a paper invoice in the “accounts receivable” file.
+3. Click on the customer name.
+4. From the list, click on the unpaid balance (usually at the bottom of the list).
+5. Click on the invoice and then change the customer message to “Past Due, Please Remit”.
+6. Print one and circle the past due message with red pen before mailing..
+7. Mail to customer.
  
 ## Inventory Spreadsheet
 
